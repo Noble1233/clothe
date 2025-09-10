@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+    <header class="container">
+        <h1>Unique Style</h1>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                ☰
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" style="background: url('coffee-bg.jpg') no-repeat center center; background-size: cover;">
+        <h2>Welcome to Unique Style</h2>
+       <p>Experience the style of perfection</p>
+        <a href="#menu" class="btn-order">Explore our Collection</a>
+    </section>
+
+    <section id="menu">
+        <h2>Our Collection</h2>
+        <div class="menu-items">
+            <div class="item">
+                <img src="imagesdress.jpeg" alt="dress">
+                <h3>Elegant Dress</h3>
+                <p>A flowy dress perfect for evening outtings and special occasions.</p>
+            </div>
+            <div class="item">
+                <img src="imagesjacket.webp" alt="jacket">
+                <h3>Classic Jacket</h3>
+                <p>A timeless jacket crafted from premium materials for all seasons</p>
+            </div>
+            <div class="item">
+                <img src="imagesshoes.jpeg" alt="sneakers">
+                <h3>Trendy Sneakers</h3>
+                <p>Confortable and stylish sneakers that go with any outfit</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Unique Style</h2>
+        <p>Discover the finest clothings styles that blend elegance with comfort. At unique style, we are passionate about delivering premium quality outfits that define your personality and elevate premiun quality outfits that define your personality and elevate your wardrobe.</p>
+        <p>From casual wear to statement pieces, our designs are crafted using high-quality fabrics and timeless trends to suit everyone's taste.</p>
+        </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@uniquestyle.com | Phone: +123 456 7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 unique styles | Follow us:</p>
+
+         <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+    </footer>
+
+
+    <script>
+        function toggleMenu(){
+            const nav = document.getElementById('nav-links');
+
+            nav.classList.toggle('show')
+        }
+    </script>
+</body>
+</html>
